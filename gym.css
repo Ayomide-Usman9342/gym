@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: color #f4f4f4;;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.logo { 
+    font-size: 22px;
+    color: #ff6f61;
+    display: flex;
+     font-family: 'Bebas Neue', sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 15px 30px;
+    position: relative;
+    width: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+.nav-links{
+    font-family: 'Bebas Neue', sans-serif;
+    display: flex;
+}
+.nav-links li{
+    margin: 0 15px;
+    list-style: none;
+}
+
+.nav-links a{
+    color: white;
+    font-size: 19px;
+    text-decoration: none;
+}
+
+.nav-links a:hover{
+    color: #ff6f61;
+}
+
+.hero{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-color: #f4f4f4;
+    background-position: center;
+    background-size: cover;
+    margin: 0;
+}
+.hero img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    justify-content: center;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h1{
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+p{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
